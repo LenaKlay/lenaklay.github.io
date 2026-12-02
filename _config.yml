@@ -41,6 +41,8 @@ sass:
     style: :compressed
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 # Excluded items
 exclude:
