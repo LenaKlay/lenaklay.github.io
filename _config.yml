@@ -7,17 +7,6 @@ baseurl: ""
 url: "https://lenaklay.github.io"
 og_image: /assets/img/profile-pic.jpg
 
-author:
-  name: Léna Kläy
-  url: "https://lenaklay.github.io"
-
-social:
-  name: Léna Kläy
-  links:
-    - https://orcid.org/0009-0006-8335-186X
-    - https://scholar.google.com/citations?user=OiSGrGYAAAAJ&hl=fr
-    - https://github.com/LenaKlay
-
 header:
   pages:
     - name: Home
