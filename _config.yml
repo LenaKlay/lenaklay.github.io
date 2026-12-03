@@ -1,8 +1,8 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # 'bundle exec jekyll serve'. If you change this file, please restart the server process.
 
-title: "Léna Kläy | Mathematical Modelling, Causal Inference, Ecology, Epidemiology, Genetics"
-description: Personal academic website of Léna Kläy. My research lies at the intersection of mathematics and life sciences. I apply mathematical and statistical methods to a broad range of questions in ecology, epidemiology and genetics. 
+title: "Léna Kläy – Applied Mathematics, Mathématiques Appliquées"
+description: Personal academic website of Léna Kläy (Lena Klay). My research lies at the intersection of maths and life sciences. I apply mathematical and statistical methods to a broad range of questions in ecology, epidemiology and genetics. 
 baseurl: ""
 url: "https://lenaklay.github.io"
 og_image: /assets/img/profile-pic.jpg
